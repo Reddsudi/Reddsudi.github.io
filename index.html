@@ -158,6 +158,38 @@
     <a class="btn" href="neural-networks-explanation.html">Read the explanation</a>
   </div>
 
+  <h2>Artifact 4 &mdash; Data Quality, Bias &amp; Privacy</h2>
+  <div class="card">
+    <span class="label">Scenario exercise &middot; AIML-500 Workshop 3</span>
+    <h3 style="margin-top:2px;">Data Challenge Scenarios: Quality, Bias, and Privacy in Practice</h3>
+
+    <p>Artifact 3 shows explaining a technical idea simply. This artifact shows a different
+    skill: judgment about the data behind a model &mdash; working through three realistic
+    challenges (a sentiment model with unreliable labels, a r&eacute;sum&eacute; screener
+    scaling to a new country, and two hospitals sharing sensitive patient data) and reasoning
+    through the decisions, tradeoffs, and validation for each.</p>
+
+    <h3>What the exercise covered</h3>
+    <ul>
+      <li><strong>Label auditing:</strong> a stratified random sample to check whether star
+      ratings are trustworthy sentiment labels &mdash; and the margin-of-error correction that
+      per-star claims need bigger samples than the overall rate.</li>
+      <li><strong>Leakage:</strong> translating before a random split lets near-copies land on
+      opposite sides of train and test; the fix is to split by duplicate cluster.</li>
+      <li><strong>Bias at scale:</strong> questioning what &ldquo;hired&rdquo; measures as a
+      label, and proposing a pilot plus selection-rate monitoring before a tenfold rollout.</li>
+      <li><strong>Privacy:</strong> federated learning on harmonized data, with differential
+      privacy whose cost falls hardest on rare conditions.</li>
+    </ul>
+
+    <h3>Skills demonstrated</h3>
+    <p>Sampling design and statistical reasoning, label auditing, leakage analysis, fairness
+    and distribution-shift reasoning, privacy-preserving collaboration design, and explaining
+    tradeoffs in plain language.</p>
+
+    <a class="btn" href="data-challenge-scenarios.html">Read the scenarios</a>
+  </div>
+
   <h2>What&rsquo;s next</h2>
   <p>More artifacts will be added to this portfolio as the course progresses, including the AI/ML
   timelines work and a professional self-assessment.</p>

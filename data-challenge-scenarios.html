@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Challenge Scenarios — Abhijeeth Reddy</title>
+<style>
+  :root { --ink:#1a1d21; --muted:#5a6470; --accent:#0b5fff; --card:#f4f6f8; --line:#dde3e8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); line-height:1.6; }
+  .wrap { max-width:820px; margin:0 auto; padding:40px 20px 64px; }
+  header { border-bottom:3px solid var(--accent); padding-bottom:20px; margin-bottom:28px; }
+  h1 { margin:0 0 6px; font-size:1.8rem; }
+  .sub { color:var(--muted); margin:0; }
+  h2 { font-size:1.3rem; margin:34px 0 10px; }
+  h3 { font-size:1.08rem; margin:20px 0 6px; }
+  p { margin:8px 0; }
+  ul { margin:8px 0 8px 20px; padding:0; }
+  li { margin:4px 0; }
+  a.back { color:var(--accent); text-decoration:none; font-weight:600; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Data Challenge Scenarios: Quality, Bias, and Privacy in Practice</h1>
+    <p class="sub">Abhijeeth Reddy &middot; AIML-500, Workshop 3 &middot; <a class="back" href="index.html">&larr; Back to portfolio</a></p>
+  </header>
+
+  <h2>Title</h2>
+  <p>Data Challenge Scenarios &mdash; a coached exercise working through three realistic
+  machine-learning data challenges: data quality and cleaning, bias and distribution shift at
+  scale, and privacy-preserving collaboration on sensitive data.</p>
+
+  <h2>Objective</h2>
+  <p>For each scenario, propose an approach, justify it, name the tradeoffs, and say how the
+  result would be validated and monitored. The exercise tests reasoning about the data behind
+  a model, not recall of techniques: what the labels actually measure, whether a test score
+  can be trusted, what breaks when a system scales to a new population, and how to
+  collaborate on sensitive data without exposing it.</p>
+
+  <h2>Process</h2>
+
+  <h3>Scenario 1 &mdash; Data Quality and Cleaning (ReviewPulse sentiment model, 800,000 reviews)</h3>
+  <p>Proposed translating as many reviews as possible, sending emoji-only and unclear reviews
+  to human labelers, and auditing the star-rating labels with a random sample stratified by
+  star level. Corrected the margin-of-error estimate after a probe: at n = 80 per star level
+  the margin is &plusmn;11%, not the &plusmn;5% that holds for the full sample of 400 &mdash; so
+  per-star claims need bigger samples. First proposed dropping 3-star reviews, then reversed
+  after a question about production traffic: the test set has to reflect production, so mixed
+  reviews stay in it with human-verified labels. Recognized that translating before a random
+  split lets a review and its translated near-copy land on opposite sides of the split; the
+  fix is to find duplicate clusters after translation and split by cluster.</p>
+
+  <h3>Scenario 2 &mdash; Bias, Distribution Shift, and Responsible Scaling (TalentBridge r&eacute;sum&eacute; screening)</h3>
+  <p>Identified differences in education systems, credentials, and language across countries
+  as sources of risk. Questioned what &ldquo;hired&rdquo; actually measures and proposed
+  post-hiring performance as a better label &mdash; while noting that manager feedback carries
+  its own biases and only exists for people who were hired. Proposed a sample pilot before
+  rollout and ongoing monitoring of selection rates by group. Reasoned from the individual
+  level: each candidate matters, which justifies rigorous testing before a tenfold scale-up.</p>
+
+  <h3>Scenario 3 &mdash; Data Sharing, Privacy, Security, and Governance (two hospitals)</h3>
+  <p>Proposed federated learning on harmonized data, with differential privacy and secure
+  aggregation on the shared updates, plus governance agreements and validation at each site.
+  Recognized that differential privacy costs model utility, and that the cost falls hardest
+  on rare conditions: the noise is fixed in magnitude, so it drowns out the signal from the
+  few patients behind a rare condition.</p>
+
+  <h2>Tools</h2>
+  <p>An AI chatbot coach (the exercise&rsquo;s Data Challenge Scenarios Coach), used as a
+  sparring partner: it posed each scenario, probed the reasoning with follow-up questions,
+  and produced the practice summary documenting the decisions. The analysis itself &mdash;
+  sampling design, margin-of-error calculation, leakage analysis, fairness and privacy
+  tradeoff reasoning &mdash; was the work.</p>
+
+  <h2>Value Proposition</h2>
+  <p>Artifact 1 shows building with AI, Artifact 2 shows evaluating ML against DL, and
+  Artifact 3 shows explaining a technical idea simply. This artifact shows a different skill:
+  judgment about the data behind a model. Knowing how to audit labels, when a test score
+  can&rsquo;t be trusted, what breaks when a system scales to a new population, and how to
+  collaborate on sensitive data without exposing it is what keeps a deployed system honest
+  &mdash; and it is the skill hiring managers need most from someone who will work with
+  real-world data.</p>
+
+  <footer>
+    Abhijeeth Reddy &middot; Professional Portfolio &middot; Built with GitHub Pages &middot; November 2026
+  </footer>
+
+</div>
+</body>
+</html>
