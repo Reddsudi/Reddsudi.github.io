@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI at Work</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; color: #1a1a1a; background: #fdfdf8; margin: 0; padding: 0; line-height: 1.6; }
+  .page { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2.4em; text-align: center; margin: 0 0 8px; letter-spacing: 0.01em; }
+  .subtitle { text-align: center; color: #666; font-style: italic; margin: 0 0 32px; }
+  hr { border: none; border-top: 2px solid #1a1a1a; margin: 32px 0; }
+  hr.thin { border-top: 1px solid #ccc; }
+  h2 { font-size: 1.5em; margin: 36px 0 12px; }
+  h3 { font-size: 1.15em; margin: 24px 0 8px; }
+  p { margin: 0 0 14px; }
+  .sources { font-family: Arial, Helvetica, sans-serif; font-size: 0.85em; }
+  .sources a { color: #1a4d8f; word-break: break-all; }
+  .sources li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>AI at Work</h1>
+<p class="subtitle">How the past month employed AI to find solutions</p>
+<hr>
+
+<h2>Introduction</h2>
+<p>We are living in the time of history where machines have arrived at such a state where they solve unsolvable problems, more importantly they can save a lot of time. But they might also be causing some unexpected problems but humans end up finding ways to arrive at solutions also using the root of the problem (AI). Let us see how the past month has employed AI to find solutions.</p>
+
+<hr class="thin">
+<h2>Cybersecurity: Defence at Machine Speed</h2>
+<p>With AI coming in, cybersecurity has seen a lot of work, even before we conclude that we can make websites, apps or servers more safe we are very sure that AI has definitely coughed up more work for the following reasons. Firstly, because of tools like Snyk and Semgrep, developers are facing a lot of potential vulnerabilities found out by the tools. The count multiplied after AI, so developers had a problem analysing all the reported vulnerabilities and understanding if they are really vulnerabilities. Security teams have always drowned in alerts though not explicitly mentioned it also included bug bounty hunters. This opens a problem and also a requirement for another model which can analyse these vulnerabilities and escalate them to developers if they are.</p>
+<p>The above situation has inspired the invention of the following tools</p>
+
+<h3>OpenAI — Daybreak Red Team &amp; Daybreak Defense Factory</h3>
+<p>Daybreak Red Team is an AI-assisted penetration testing tool for websites. It scans the source code continuously and decides whether the vulnerability submitted is really exploitable and Defense Factory submits a ready fix which would have already been tested to see if it works and which is ready to be merged into the production.</p>
+
+<h3>Simbian — Continuous Pentesting &amp; AI Detection Engineering Agent</h3>
+<p>Instead of checking vulnerabilities once in a while, Simbian has introduced an additional tool that pentests continuously and detects vulnerabilities as they appear. Another important value this has offered is being able to detect the vulnerabilities that static tools would not find, as a result the vulnerabilities detected by pentesting help tune the detection rules and further testing is done on the basis of these tuned rules.</p>
+
+<hr class="thin">
+<h2>Mechanical Engineering: From Scan to Model, Automatically</h2>
+<p>Scan to model is a process where some probably legacy part is scanned by a 3D scanner and analysed by CAD and rebuilt from scratch. Here the problem to build an exact BOM (Bill of materials) is difficult. And many changes might have been made to the part since decades for different use cases, now as we just have the scan we are also unaware of the history of change as the file is already lost. 3D scanner just produces a dumb mesh and it's up to engineers to understand the scan and reconstruct it which is hours to days of work.</p>
+
+<h3>QUICKSURFACE — QUICKSURFACE AI</h3>
+<p>QUICKSURFACE tool is an AI-powered reverse engineering tool, which when scanned and fed into it recognizes holes, fillets, chamfers, draft angles, extrusions and many more required things and creates an editable CAD sketch, editable dimensions and a feature tree. So the workflow is running through a dumb mesh to an AI-powered sketch which can reduce working hours or days to just minutes.</p>
+
+<h3>PTC — Orion AI Platform, Creo 2027 &amp; Windchill 2027</h3>
+<p>PTC Orion platform is an AI platform from PTC which has many agents built on top of it. Creo and Windchill are two of the products on it. As we have talked about the bill of materials and change of history as problem, this platform gathers the data that previously existed, but each tool kept its own data, for example Creo had the CAD model, Windchill saw change history, Servigistics (another tool) had service data. So now with this platform the data which all the agents cross reference and agree on is gathered as a single source of truth to arrive at decisions about next steps which would take a human several days.</p>
+
+<h3>Optelos + Flatlogic — CADground</h3>
+<p>The 3D scanner as we have talked about before would have produced a dumb mesh and to make that part easier, this agent scans the parts mesh entirely using virtual drones and returns CAD-ready models, floor plans, dimensions and reports. When the user describes the desired problem the agent inspects it from all POVs and builds a geometry in the workspace, where the human user can check, modify and approve the provided model.</p>
+
+<hr class="thin">
+<h2>Law</h2>
+
+<h3>AWS — AWS Quick for Legal</h3>
+<p>Law basically relies massively on details, research and keen observations. Before AI, junior lawyers and paralegals were all spending hours of work in researching and making notes of important details. And in real time, a lawyer could not afford to make a mistake of citing a case that was later overruled, or misstating a fact or misquoting an opinion, which might be small mistakes but could result in drastic consequences.</p>
+
+<h3>Harvey — Case Law Citator &amp; Brief Cite Check</h3>
+<p>This tool checks all the previous cases and flags the cases whose citations are used to check if the courts have later overruled those cases. In addition to that they also assess if the negative treatment affects the lawyer's point and use case in this particular case. It works on the brief provided by the lawyer, co-counsel's draft and opposing counsel's filing.</p>
+
+<h3>Paxton AI — Paxton Corpus</h3>
+<p>It has 68,000 govt sources, alongside 50-state case law. Paxton's research catalogues from 8000 govt authorities across the USA.</p>
+
+<hr class="thin">
+<h2>The pattern</h2>
+<p>We can arrive at the idea that no matter which industry we consider, AI has been moving from being suggestive and advisory to finishing tasks each day, as we see in the cases of Daybreak where it automatically does the pentesting. But even though AI is moving towards proficiency of being able to finish work, we see that the customers are identifying and encouraging the presence of humans in the loop. Because in many cases like 3D CAD designs or cybersecurity, the final decision lies in the hands of humans.</p>
+
+<hr>
+<h2>Sources</h2>
+<ul class="sources">
+<li><a href="https://openai.com/daybreak/defense-factory/">https://openai.com/daybreak/defense-factory/</a></li>
+<li><a href="https://cybersecuritynews.com/openai-two-ai-cybersecurity-tools/amp/">https://cybersecuritynews.com/openai-two-ai-cybersecurity-tools/amp/</a></li>
+<li><a href="https://markets.financialcontent.com/smdailypress/article/bizwire-2026-12-3-simbian-launches-continuous-pentesting-and-detection-engineering-to-counter-artex-powered-attacks">https://markets.financialcontent.com/smdailypress/article/bizwire-2026-12-3-simbian-launches-continuous-pentesting-and-detection-engineering-to-counter-artex-powered-attacks</a></li>
+<li><a href="https://fl-ims.com/blogs/quicksurface-ai-2027-scan-to-cad-reverse-engineering">https://fl-ims.com/blogs/quicksurface-ai-2027-scan-to-cad-reverse-engineering</a></li>
+<li><a href="https://investor.ptc.com/resources/news/news-details/2026/PTC-Delivers-New-Wave-of-Products-and-AI-Capabilities-to-Transform-How-Products-Are-Designed-Built-and-Maintained-at-PTC-NEXT/default.aspx">https://investor.ptc.com/resources/news/news-details/2026/PTC-Delivers-New-Wave-of-Products-and-AI-Capabilities-to-Transform-How-Products-Are-Designed-Built-and-Maintained-at-PTC-NEXT/default.aspx</a></li>
+<li><a href="https://optelos.com/optelos-flatlogic-introduces-cadground-ai/">https://optelos.com/optelos-flatlogic-introduces-cadground-ai/</a></li>
+<li><a href="https://arraylaw.com/blog/aws-quick-legal-ai-agents/">https://arraylaw.com/blog/aws-quick-legal-ai-agents/</a></li>
+<li><a href="https://www.harvey.ai/blog/us-case-law-citator-and-brief-cite-check">https://www.harvey.ai/blog/us-case-law-citator-and-brief-cite-check</a></li>
+<li><a href="https://www.paxton.ai/post/paxton-corpus">https://www.paxton.ai/post/paxton-corpus</a></li>
+</ul>
+
+</div>
+</body>
+</html>
